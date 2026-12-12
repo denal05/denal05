@@ -3,7 +3,7 @@
 **Certified Adobe Commerce developer. Experienced project leader. A dependable go-to person for Magento. | Reformed Christian. Soli Deo gloria.**
 
 ## Hi there 👋
-I am a Magento 2 developer from North Macedonia with 6 years of
+I am a Magento 2 developer from North Macedonia with 8 years of
 hands-on e-commerce experience, 7 years of project-management
 experience, and an IT career spanning 25+ years.
 
@@ -16,7 +16,7 @@ Docker-based development environments, and production troubleshooting.
 
 | 💻 IT | 📋 Project Management | 🛒 E-commerce |
 |:---:|:---:|:---:|
-| **25+ years** | **7 years** | **6 years** |
+| **25+ years** | **7 years** | **8 years** |
 
 🏅 **Adobe Certified Professional – Adobe Commerce Developer**  
 Technical implementation expertise combined with project delivery and an understanding of business requirements.
